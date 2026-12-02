@@ -1,5 +1,5 @@
-from src.tools.tools import web_search
+from src.tools.tools import web_search,scrape_url
 
-res = web_search("what is capital of France")
+res = scrape_url("https://www.axopen.com/blog/2025/08/comment-fonctionne-un-rag/")
 
 print(res)
